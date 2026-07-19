@@ -1,0 +1,37 @@
+﻿  tetris.cpp
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(60,23): warning C4244: 'initializing': conversion from 'T' to 'int', possible loss of data
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(60,23): warning C4244:         with
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(60,23): warning C4244:         [
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(60,23): warning C4244:             T=float
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(60,23): warning C4244:         ]
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(61,23): warning C4244: 'initializing': conversion from 'T' to 'int', possible loss of data
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(61,23): warning C4244:         with
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(61,23): warning C4244:         [
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(61,23): warning C4244:             T=float
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(61,23): warning C4244:         ]
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(102,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(266,31): warning C4244: 'initializing': conversion from 'T' to 'int', possible loss of data
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(266,31): warning C4244:         with
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(266,31): warning C4244:         [
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(266,31): warning C4244:             T=float
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(266,31): warning C4244:         ]
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(267,31): warning C4244: 'initializing': conversion from 'T' to 'int', possible loss of data
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(267,31): warning C4244:         with
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(267,31): warning C4244:         [
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(267,31): warning C4244:             T=float
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(267,31): warning C4244:         ]
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(288,35): warning C4244: 'initializing': conversion from 'T' to 'int', possible loss of data
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(288,35): warning C4244:         with
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(288,35): warning C4244:         [
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(288,35): warning C4244:             T=float
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(288,35): warning C4244:         ]
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(289,35): warning C4244: 'initializing': conversion from 'T' to 'int', possible loss of data
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(289,35): warning C4244:         with
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(289,35): warning C4244:         [
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(289,35): warning C4244:             T=float
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(289,35): warning C4244:         ]
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(336,58): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(336,43): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(349,55): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\GT\Desktop\Haziq\Game\Tetris\Tetris\tetris.cpp(349,40): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  Tetris.vcxproj -> C:\Users\GT\Desktop\Haziq\Game\Tetris\x64\Debug\Tetris.exe
